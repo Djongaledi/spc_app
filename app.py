@@ -1,4 +1,4 @@
-"""import streamlit as st
+import streamlit as st
 import pandas as pd
 from database import get_connection, NIVEAUX_SPC
 from utils_qr import generer_qr_code
@@ -105,4 +105,4 @@ if st.button("🔍 Chercher ma Carte"):
         except Exception as e:
             st.error(f"❌ Erreur lors de la connexion à la base de données : {e}")
     else:
-        st.warning("Veuillez saisir un matricule.")"""
+        st.warning("Veuillez saisir un matricule.")
